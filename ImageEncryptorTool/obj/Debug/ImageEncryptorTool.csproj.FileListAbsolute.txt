@@ -1,0 +1,13 @@
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\bin\Debug\ImageEncryptorTool.exe.config
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\bin\Debug\ImageEncryptorTool.exe
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\bin\Debug\ImageEncryptorTool.pdb
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEncryptorTool.csproj.AssemblyReference.cache
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEncryptorTool.Form1.resources
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEncryptorTool.Properties.Resources.resources
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEncryptorTool.csproj.GenerateResource.cache
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEncryptorTool.csproj.CoreCompileInputs.cache
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEncryptorTool.exe
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEncryptorTool.pdb
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEncryptorTool.exe.config
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\bin\Debug\Guna.UI2.dll
+E:\Marwan\Courses\C#\20\ImageEncryptorTool\obj\Debug\ImageEnc.9791FA54.Up2Date
